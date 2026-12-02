@@ -1,2 +1,10 @@
-User-agent: Yeti
-Allow:/
+User-agent: *
+Allow: /
+Disallow: /newkids/admin.html
+Disallow: /newkids/page-editor.html
+Disallow: /newkids/write.html
+Disallow: /newkids/app/admin.html
+Disallow: /newkids/app/visits.html
+Disallow: /entercoding-delivery/
+
+Sitemap: https://n-kids.github.io/newkids/sitemap.xml
