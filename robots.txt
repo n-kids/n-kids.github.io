@@ -5,6 +5,9 @@ Disallow: /newkids/page-editor.html
 Disallow: /newkids/write.html
 Disallow: /newkids/app/admin.html
 Disallow: /newkids/app/visits.html
+Disallow: /newkids/culture.html
+Disallow: /newkids/performance.html
+Disallow: /newkids/season.html
 Disallow: /entercoding-delivery/
 
 Sitemap: https://n-kids.github.io/newkids/sitemap.xml
