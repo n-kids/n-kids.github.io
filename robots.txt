@@ -1,12 +1,20 @@
 User-agent: *
 Allow: /
+Disallow: /newkids/admin
 Disallow: /newkids/admin.html
+Disallow: /newkids/page-editor
 Disallow: /newkids/page-editor.html
+Disallow: /newkids/write
 Disallow: /newkids/write.html
+Disallow: /newkids/app/admin
 Disallow: /newkids/app/admin.html
+Disallow: /newkids/app/visits
 Disallow: /newkids/app/visits.html
+Disallow: /newkids/culture
 Disallow: /newkids/culture.html
+Disallow: /newkids/performance
 Disallow: /newkids/performance.html
+Disallow: /newkids/season
 Disallow: /newkids/season.html
 Disallow: /entercoding-delivery/
 
